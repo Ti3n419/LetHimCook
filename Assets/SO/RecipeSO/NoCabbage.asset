@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4df9a8ba2b2bae44b54c1608630714a, type: 3}
+  m_Name: NoCabbage
+  m_EditorClassIdentifier: 
+  kitchenObjsSOList:
+  - {fileID: 11400000, guid: 9fc5db5ff8f7dfa419a4721a7171b213, type: 2}
+  - {fileID: 11400000, guid: 236e902910082d14285e496cffd82400, type: 2}
+  - {fileID: 11400000, guid: 8fbe5a0ff10b75940a10434fc17f9448, type: 2}
+  - {fileID: 11400000, guid: f87aa44bca162d14992a258b2c9fa1ce, type: 2}
+  recipeName: NoCabbage
